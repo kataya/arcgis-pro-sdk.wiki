@@ -44,13 +44,13 @@ ArcGIS Pro のアドインを開発するマシンの要件は次の通りです
       * Existing add-ins, already deployed, will work at 2.7 with no change to their forward compatibility.
       * New add-ins created at 2.7 will require the minimum target framework set to 4.8 or they will not compile (this is the default setting in the Pro SDK).
       * Existing add-ins which are recompiled at 2.7 (e.g. because a code change was made) will also require the minimum target framework set to 4.8 or they will not compile. Note: As always, if an existing add-in is changed for any reason, the desktopVersion attribute in its Config.daml file should be changed to reflect the version of Pro it was last compiled against, in this case, now 2.7.-->
-*  ArcGIS Pro 2.5 のリリースから, 最小の .NET ターゲットは4.8 になりました。これはお客様やあなたのアドインにとって、何を意味するのでしょうか？
-      * すでにデプロイされている既存のアドインは、2.7でも前方互換性を変更することなく動作します。
-      * 2.7で作成された新しいアドインは、ターゲットフレームワークの最小値を 4.8 に設定していないと、コンパイルできません（これはPro SDKのデフォルト設定です）。
-      * 既存のアドインを 2.7 で再コンパイルする場合（コード変更が行われた場合など）、ターゲットフレームワークの最小値を 4.8 に設定していないと、コンパイルできません。
+*  ArcGIS Pro 2.5 のリリースから, 最小の .NET ターゲットは 4.8 になりました。これはお客さまやあなたのアドインにとって、何を意味するのでしょうか？
+      * すでにデプロイされている既存のアドインは、2.7 でも前方互換性を変更することなく動作します。
+      * 2.7 で作成された新しいアドインは、ターゲット フレームワークの最小値を 4.8 に設定していないと、コンパイルできません（これはPro SDK のデフォルト設定です）。
+      * 既存のアドインを 2.7 で再コンパイルする場合（コード変更が行われた場合など）、ターゲット フレームワークの最小値を 4.8 に設定していないと、コンパイルできません。
 
 <!--To migrate add-ins previously developed with 4.6.1 to 4.8, please consult technical support article [How To: Convert a version 2.0 to 2.4 ArcGIS Pro SDK add-in solution to Pro 2.5 and later versions](https://support.esri.com/en/Technical-Article/000022645) for more information-->
-.NET Framework 4.6.1 で開発したアドインを 4.8 に移行する場合、 [How To: Convert a version 2.0 to 2.4 ArcGIS Pro SDK add-in solution to Pro 2.5 and later versions](https://support.esri.com/en/Technical-Article/000022645) のテクニカルサポート記事を参照してください。
+.NET Framework 4.6.1 で開発したアドインを 4.8 に移行する場合、 [How To: Convert a version 2.0 to 2.4 ArcGIS Pro SDK add-in solution to Pro 2.5 and later versions](https://support.esri.com/en/Technical-Article/000022645) のテクニカル サポート記事を参照してください。
 
 #### ArcGIS Pro
 
@@ -73,16 +73,17 @@ ArcGIS Pro のアドインを開発するマシンの要件は次の通りです
 #### サードパーティー アセンブリ <!--Third party assemblies-->
 _**Newtonsoft Json**_
 <!--* At 2.7 ArcGIS Pro is using version 12.0.1 of the Newtonsoft Json NuGet. If you require Newtonsoft NuGet in your add-ins it is recommended to use the same version.  -->
-* ArcGIS Pro 2.7 では、Newtonsoft Json NuGet のバージョン 12.0.1 を使用しています。アドインで Newtonsoft NuGet が必要な場合は、同じバージョンのNewtonsoft Json を使うことを推奨します。
+* ArcGIS Pro 2.7 では、Newtonsoft Json NuGet のバージョン 12.0.1 を使用しています。アドイン で Newtonsoft NuGet が必要な場合は、同じバージョンの Newtonsoft Json を使うことを推奨します。
 
 _**CefSharp**_
 <!--* At 2.7 ArcGIS is using version 81.3.100 of CefSharp. Pro includes the CefSharp.dll, CefSharp.Core.dll and CefSharp.Wpf.dll in the "C:\Program Files\ArcGIS\Pro\bin\cef" installation location.  To use the CefSharp ChromiumWebBrowser control, consult [ChromiumWebBrowser](https://github.com/ArcGIS/arcgis-pro-sdk/wiki/ProConcepts-Framework#chromiumwebbrowser) -->
-* ArcGIS Pro 2.7 では、CefSharpのバージョン 81.3.100 を使用しています。 Pro では、CefSharp.dll, CefSharp.Core.dll, CefSharp.Wpf.dll を、"C:\Program Files\ArcGIS\Pro\bin\cef" のインストール先に配置しています。CefSharp ChromiumWebBrowser コントロールを使用するには、[ChromiumWebBrowser](https://github.com/ArcGIS/arcgis-pro-sdk/wiki/ProConcepts-Framework#chromiumwebbrowser) をご参照ください。
+* ArcGIS Pro 2.7 では、CefSharp のバージョン 81.3.100 を使用しています。Pro では、CefSharp.dll, CefSharp.Core.dll, CefSharp.Wpf.dll を、"C:\Program Files\ArcGIS\Pro\bin\cef" のインストール先に配置しています。CefSharp ChromiumWebBrowser コントロールを使用するには、[ChromiumWebBrowser](https://github.com/ArcGIS/arcgis-pro-sdk/wiki/ProConcepts-Framework#chromiumwebbrowser) をご参照ください。
 
 <!--Please consult technical support article [How To: Fix compiler error(s) using CefSharp and the ArcGIS Pro SDK ChromiumWebBrowser Control in an add-in](https://support.esri.com/en/Technical-Article/000022628) for more information-->
-詳細は次の [How To: Fix compiler error(s) using CefSharp and the ArcGIS Pro SDK ChromiumWebBrowser Control in an add-in](https://support.esri.com/en/Technical-Article/000022628) テクニカルドキュメントをご参照ください。
+詳細は次の [How To: Fix compiler error(s) using CefSharp and the ArcGIS Pro SDK ChromiumWebBrowser Control in an add-in](https://support.esri.com/en/Technical-Article/000022628) のテクニカル ドキュメントをご参照ください。
 
-Note: [ArcGIS Pro system requirements](http://pro.arcgis.com/en/pro-app/get-started/arcgis-pro-system-requirements.htm) 
+<!--Note: [ArcGIS Pro system requirements](http://pro.arcgis.com/en/pro-app/get-started/arcgis-pro-system-requirements.htm) -->
+注: [ArcGIS Pro system requirements](http://pro.arcgis.com/en/pro-app/get-started/arcgis-pro-system-requirements.htm) 
 
 ## ArcGIS Pro SDK for .NET のインストール<!--Installing ArcGIS Pro SDK for .NET-->
 
@@ -105,8 +106,8 @@ ArcGIS Pro SDK for .NET は、以下のいずれかのオプションを使用�
 | ArcGIS Pro SDK for .NET (Utilities)  | proapp-sdk-utilities.vsix  | A collection of utilities to help create ArcGIS Pro add-ins|-->
 | 名称|ファイル|機能|
 | ------------- | ------------- |------------- |
-| ArcGIS Pro SDK for .NET | proapp-sdk-templates.vsix | ArcGIS Pro アドインを作成するための、プロジェクトとアイテムテンプレートのコレクション|
-| ArcGIS Pro SDK for .NET (Utilities)  | proapp-sdk-utilities.vsix  | ArcGIS Pro アドインの作成に役立つユーティリティのコレクション|
+| ArcGIS Pro SDK for .NET | proapp-sdk-templates.vsix | ArcGIS Pro アドインを作成するための、プロジェクト とアイテム テンプレート のコレクション|
+| ArcGIS Pro SDK for .NET (Utilities)  | proapp-sdk-utilities.vsix  | ArcGIS Pro アドインの作成に役立つユーティリティ のコレクション|
 
 
 #### ArcGIS Pro SDK for .NET templates 
@@ -114,7 +115,7 @@ ArcGIS Pro SDK for .NET は、以下のいずれかのオプションを使用�
 パッケージ: proapp-sdk-templates.vsix  
 
 <!--ArcGIS Pro SDK for .NET provides the following project and item templates:-->
-ArcGIS Pro SDK for .NET は次のプロジェクトとアイテムテンプレートを提供しています:
+ArcGIS Pro SDK for .NET は次のプロジェクト とアイテム テンプレート を提供しています:
 <table>
 <tr><th>C# </th> <th> VB</th><th> Name</th> </tr>
 <tr><td><span title="ArcGIS Pro Add-in C#"><img src="https://Esri.github.io/arcgis-pro-sdk/images/VisualStudioTemplates/ArcGISProModuleC32.png"></span> </td><td> <span title="ArcGIS Pro Add-in VB"><img src="https://Esri.github.io/arcgis-pro-sdk/images/VisualStudioTemplates/ArcGISProModuleVB32.png"></span> </td><td> ArcGIS Pro Module Add-in Project template </td></tr>
@@ -153,22 +154,35 @@ ArcGIS Pro SDK for .NET は次のプロジェクトとアイテムテンプレ�
 <tr><td><span title="ArcGIS Pro Split Button C#"><img src="https://Esri.github.io/arcgis-pro-sdk/images/VisualStudioTemplates/ArcGISProSplitButtonC32.png"></span> </td><td> <span title="ArcGIS Pro Split Button VB"><img src="https://Esri.github.io/arcgis-pro-sdk/images/VisualStudioTemplates/ArcGISProSplitButtonVB32.png"></span> </td><td> ArcGIS Pro Split Button</td></tr>
 </table>
 
-In general, there is a one-to-one correspondence between a framework UI element extensibility point (e.g. button, tool, menu, dockpane, etc) and an item template. Use the relevant item template to add the corresponding extensibility point to your Add-in. 
+<!--In general, there is a one-to-one correspondence between a framework UI element extensibility point (e.g. button, tool, menu, dockpane, etc) and an item template. Use the relevant item template to add the corresponding extensibility point to your Add-in. -->
+一般的に、フレームワークのUI 要素の拡張ポイント(button, tool, menu, dockpane など)とアイテム テンプレートの間には 1 対 1 の対応関係があります。
+対応する拡張ポイントをアドイン に追加するには、関連するアイテム テンプレート を使用します。  
 
-Note: For the following item templates a further description may be useful:
+<!--Note: For the following item templates a further description may be useful:-->
+注：さらに詳しい説明がある以下のアイテム テンプレート は、便利かもしれません。
 
 ##### Drop Handler
-The ArcGIS Pro Framework supports drag and drop via two virtual functions: [OnDragOver](https://pro.arcgis.com/en/pro-app/latest/sdk/api-reference/#topic10438.html) and [OnDrop](https://pro.arcgis.com/en/pro-app/latest/sdk/api-reference/#topic10439.html). Use the Drop Handler template to add basic implementations of these methods to your add-in to help get you started with drag and drop support for your custom panes and dockpanes.  
+<!--The ArcGIS Pro Framework supports drag and drop via two virtual functions: [OnDragOver](https://pro.arcgis.com/en/pro-app/latest/sdk/api-reference/#topic10438.html) and [OnDrop](https://pro.arcgis.com/en/pro-app/latest/sdk/api-reference/#topic10439.html). Use the Drop Handler template to add basic implementations of these methods to your add-in to help get you started with drag and drop support for your custom panes and dockpanes.  
+[Excel Drop Handler sample](https://github.com/Esri/arcgis-pro-sdk-community-samples/tree/master/Content/ExcelDropHandler)-->
+ArcGIS Pro Framework では、2 つの仮想関数によるドラッグ & ドロップがサポートされています。それは、[OnDragOver](https://pro.arcgis.com/en/pro-app/latest/sdk/api-reference/#topic10438.html) と [OnDrop](https://pro.arcgis.com/en/pro-app/latest/sdk/api-reference/#topic10439.html) です。これらのメソッドの基本的な実装をアドイン に追加し、custom pane や dockpane でドラッグ & ドロップの機能をサポートを開始するのに、Drop Handler テンプレート を使用して下さい。  
 [Excel Drop Handler sample](https://github.com/Esri/arcgis-pro-sdk-community-samples/tree/master/Content/ExcelDropHandler)
 
 ##### Embeddable Control
-Use the Embeddable Control template to add a pop-up or similar UI to your custom map tools. When a map tool is activated, its associated embeddable control (if it has one) is displayed on-top-of the active map view. When the map tool is de-activated, the embeddable control is hidden.
+<!--Use the Embeddable Control template to add a pop-up or similar UI to your custom map tools. When a map tool is activated, its associated embeddable control (if it has one) is displayed on-top-of the active map view. When the map tool is de-activated, the embeddable control is hidden.
+[ProGuide: Using Embeddable Controls](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Using-Embeddable-Controls)  
+[Basic Map Tool sample](https://github.com/Esri/arcgis-pro-sdk-community-samples/tree/master/Map-Exploration/BasicMapTool)  
+[Map Tool with OverlayControl Sample](https://github.com/Esri/arcgis-pro-sdk-community-samples/tree/master/Map-Exploration/MapToolWithOverlayControl)-->
+ポップアップ などの UI をカスタム マップツール に追加するには、Embeddable Control テンプレートを使用して下さい。マップツール をアクティブにすると、もし存在する場合、関連したembeddable control がアクティブなマップ ビュー上に表示されます。マップツール が非アクティブになると、embeddable control は非表示になります。
 [ProGuide: Using Embeddable Controls](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Using-Embeddable-Controls)  
 [Basic Map Tool sample](https://github.com/Esri/arcgis-pro-sdk-community-samples/tree/master/Map-Exploration/BasicMapTool)  
 [Map Tool with OverlayControl Sample](https://github.com/Esri/arcgis-pro-sdk-community-samples/tree/master/Map-Exploration/MapToolWithOverlayControl)
 
 ##### Map Pane Impersonation
-If you want your custom pane to "use" the map TOC content control (and not a custom content control) then you must "impersonate" the map pane. Run this template to generate the necessary code to implement a custom pane with map pane impersonation.  
+<!--If you want your custom pane to "use" the map TOC content control (and not a custom content control) then you must "impersonate" the map pane. Run this template to generate the necessary code to implement a custom pane with map pane impersonation.  
+[ProGuide: Map Pane Impersonation](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Map-Pane-Impersonation)  
+[ImpersonateMapPane Sample](https://github.com/Esri/arcgis-pro-sdk-community-samples/tree/master/Map-Exploration/ImpersonateMapPane)-->
+マップ TOC コンテンツ コントロール (カスタム コンテンツ コントロールではなく) を "使用" したい場合は、マップ ペインを "偽装" する必要があります。
+マップ ペイン の偽装でカスタム ペイン を実装するのに必要なコードを生成するには、このテンプレート を実行します。  
 [ProGuide: Map Pane Impersonation](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Map-Pane-Impersonation)  
 [ImpersonateMapPane Sample](https://github.com/Esri/arcgis-pro-sdk-community-samples/tree/master/Map-Exploration/ImpersonateMapPane)
 
@@ -177,9 +191,9 @@ If you want your custom pane to "use" the map TOC content control (and not a cus
 パッケージ: proapp-sdk-utilities.vsix  
 
 <!--ArcGIS Pro SDK for .NET (Utilities) provides the following utilities that extend the Visual Studio environment:-->
-ArcGIS Pro SDK for .NET (Utilities) は、Visual Studio 環境を拡張する次のようなユーティリティを提供します:
+ArcGIS Pro SDK for .NET (Utilities) は、Visual Studio 環境を拡張する次のようなユーティリティ（日本語UI: ArcGIS Pro の参照先を修正、ArcGIS Pro のDAML Idを生成）を提供します。
 
-![pro-fix-references](https://Esri.github.io/arcgis-pro-sdk/images/Home/proapp-sdk-utilities.png "ArcGIS Pro SDK(Utilities)") 
+![pro-fix-references](https://Esri.github.io/arcgis-pro-sdk/images/Home/proapp-sdk-utilities.png "ArcGIS Pro SDK(Utilities)") 　
 
 <!--
 Name               | Description
@@ -188,8 +202,8 @@ Pro Fix References utility | Fixes broken references in an ArcGIS Pro add-in. Br
 Pro Generate DAML Ids utility| Converts all of the ArcGIS Pro Desktop Application Markup Language (DAML) string IDs into static string properties organized by DAML element types (for example, Button, Dockpane, Tool, Condition, and so on). This allows you to use the IntelliSense feature of Visual Studio within your source code file to add IDs, rather than having to manually type DAML string IDs).-->
 名称               | 説明
 ----------------------------  | --------------------------------------
-Pro Fix References utility | ArcGIS Pro アドインの壊れた参照を修正します。壊れた参照は、アドインを他の同僚と共有したり、ArcGIS Pro アセンブリ参照がインストールした場所とは異なる場所を指しているアドインをダウンロードした場合に発生することがあります。
-Pro Generate DAML Ids utility| ArcGIS Pro Desktop Application Markup Language (DAML) のすべての文字列 ID を、DAML 要素タイプ (Button、Dockpane、Tool、Condition など) によって整理された静的な文字列プロパティに変換します。これにより、DAML 文字列 ID を手動で入力するのではなく、ソース コード ファイル内の Visual Studio の IntelliSense 機能を使用して ID を追加することができます。
+Pro Fix References utility | ArcGIS Pro アドイン の壊れた参照を修正します。壊れた参照は、アドイン を他の同僚と共有したり、ArcGIS Pro アセンブリ参照 がインストールした場所とは異なる場所を指しているアドイン をダウンロードした場合に発生することがあります。
+Pro Generate DAML Ids utility | ArcGIS Pro Desktop Application Markup Language (DAML) のすべての文字列 ID を、DAML 要素タイプ (Button、Dockpane、Tool、Condition など) によって整理された静的な文字列プロパティに変換します。これにより、DAML 文字列 ID を手動で入力するのではなく、ソース コード ファイル内の Visual Studio の IntelliSense 機能を使用して ID を追加することができます。
 
 ## Getting started
 
@@ -209,12 +223,12 @@ Add any of the ArcGIS Pro managed assemblies that comprise its API as references
 
 ArcGIS Pro API はマネージド .NET アセンブリです。.NET メタデータまたは PIA (Primary Interop Assemblies) を含む中間アセンブリは必要ありません。
 
-API を構成する ArcGIS Pro マネージドアセンブリを、Visual Studio アドイン プロジェクトで直接参照として追加します。
+API を構成する ArcGIS Pro マネージド アセンブリを、Visual Studio アドイン プロジェクトで直接参照として追加します。
 
 ![pro-references.png](https://Esri.github.io/arcgis-pro-sdk/images/Home/pro-references.png "ArcGIS Pro API References") 
 
 <!--A complete list of the ArcGIS Pro assemblies in the public API is provided below. Consult the online [API Reference](https://pro.arcgis.com/en/pro-app/latest/sdk/api-reference) for specific details of each assembly:-->
-公開 API に含まれる ArcGIS Pro アセンブリの完全なリストを以下に示します。各アセンブリの具体的な詳細については、オンラインの [API Reference](https://pro.arcgis.com/en/pro-app/latest/sdk/api-reference) を参照してください。
+パブリックAPI に含まれる ArcGIS Pro アセンブリ の完全なリストを以下に示します。各アセンブリの具体的な詳細については、オンラインの [API Reference](https://pro.arcgis.com/en/pro-app/latest/sdk/api-reference) を参照してください。
 
 ### Core
 
@@ -252,7 +266,7 @@ ArcGIS.Desktop.Workflow.dll       | Provides functionality to create, configure,
 ### Extensions with no public API
 
 <!--There are extension assemblies in {ArcGIS Pro Installation folder}\bin\Extensions subfolders) that do not have a public API. They are currently for Esri internal use only.-->
-{ArcGIS Pro インストールフォルダ}\bin\Extensions サブフォルダには、パブリック API を持たないExtension アセンブリがあります。これらは現在 Esri 内部でのみ使用されています。
+{ArcGIS Pro インストールフォルダ}\bin\Extensions サブフォルダには、パブリックAPI を持たないExtension アセンブリがあります。これらは現在 Esri 内部でのみ使用されています。
 
 * ArcGIS.Desktop.Analyst3D.dll
 * ArcGIS.Desktop.Aviation.dll
@@ -282,19 +296,22 @@ ArcGIS.Desktop.Workflow.dll       | Provides functionality to create, configure,
 * ArcGIS.Desktop.Workflow.Client.dll
 
 <!--Note: Static string resource properties and image resources included within the public API assemblies are for Esri internal use only. They are not intended for use in third-party add-ins.-->
-注: パブリック API アセンブリに含まれる静的文字列リソース プロパティおよびイメージ リソースは、Esri 内部での使用のみを目的としています。サードパーティのアドインでの使用は意図していません。 
+注: パブリックAPI アセンブリに含まれる静的文字列リソース プロパティおよびイメージ リソースは、Esri 内部での使用のみを目的としています。サードパーティのアドインでの使用は意図していません。  
 
 ### ArcGIS Pro Extensions Nuget
 
 <!--The ArcGIS Pro Extensions NuGet contains all the Pro API assemblies needed to compile your Add-ins and Configurations and offers an alternate way to reference the ArcGIS Pro assemblies in your add-in and configuration over traditional file based references. -->
-ArcGIS Pro Extensions NuGet には、アドインや構成のコンパイルに必要なすべての Pro API アセンブリが含まれており、従来のファイル ベースの参照に代わり、アドインやコンフィグレーションで ArcGIS Pro アセンブリを参照する方法を提供します。
+ArcGIS Pro Extensions NuGet には、アドイン や 構成 のコンパイルに必要なすべての Pro API アセンブリが含まれており、従来のファイル ベースの参照に代わり、アドイン や 構成 で ArcGIS Pro アセンブリを参照する方法を提供します。
 
 <!--The ArcGIS Pro Extensions NuGet will only work with:-->
 ArcGIS Pro Extensions NuGet は、次の環境のみで動作します:
 
-* Visual Studio 2017 update 8 or higher (Professional, Enterprise, and Community Editions)
+<!--* Visual Studio 2017 update 8 or higher (Professional, Enterprise, and Community Editions)
 * NuGet Package Management format setting in Visual Studio must be PackageReference.
-* As of Pro 2.5, .Net Target Framework must be set to 4.8. This is important if you are adding the Nuget to a pre 2.5 add-in project.
+* As of Pro 2.5, .Net Target Framework must be set to 4.8. This is important if you are adding the Nuget to a pre 2.5 add-in project.-->
+* Visual Studio 2017 update 8 以上 (Professional, Enterprise, Community Editions)
+* Visual StudioでのNuGet パッケージ管理形式は `PackageReference` でなければなりません。  
+* Pro 2.5 の時点では、.Net のターゲット フレームワークは 4.8 に設定する必要があります。これは、2.5 より前のアドイン プロジェクトにNuget を追加する場合に重要です。
 
 [ProGuide: ArcGIS Pro Extensions NuGet](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-ArcGIS-Pro-Extensions-NuGet)
 
@@ -345,10 +362,10 @@ ArcGIS Pro 2.7 SDK for .NET リリースでは、以下の機能が利用でき�
       * Existing add-ins, already deployed, will work at 2.7 with no change to their forward compatibility.
       * New add-ins created at 2.7 will require the minimum target framework set to 4.8 or they will not compile (this is the default setting in the Pro SDK).
       * Existing add-ins which are recompiled at 2.7 (e.g. because a code change was made) will also require the minimum target framework set to 4.8 or they will not compile. Note: As always, if an existing add-in is changed for any reason, the desktopVersion attribute in its Config.daml file should be changed to reflect the version of Pro it was last compiled against, in this case, now 2.7.-->
-*  ArcGIS Pro 2.5 のリリースから, 最小の .NET ターゲットは4.8 になりました。これはお客様やあなたのアドインにとって、何を意味するのでしょうか？
-      * すでにデプロイされている既存のアドインは、2.7でも前方互換性を変更することなく動作します。
-      * 2.7で作成された新しいアドインは、ターゲットフレームワークの最小値を 4.8 に設定していないと、コンパイルできません（これはPro SDKのデフォルト設定です）。
-      * 既存のアドインを 2.7 で再コンパイルする場合（コード変更が行われた場合など）、ターゲットフレームワークの最小値を 4.8 に設定していないと、コンパイルできません。
+*  ArcGIS Pro 2.5 のリリースから, 最小の .NET ターゲットは 4.8 になりました。これはお客様やあなたのアドインにとって、何を意味するのでしょうか？
+      * すでにデプロイされている既存のアドイン は、2.7 でも前方互換性を変更することなく動作します。
+      * 2.7 で作成された新しいアドインは、ターゲット フレームワークの最小値を 4.8 に設定していないとコンパイルできません（これは Pro SDK のデフォルト設定です）。
+      * 既存のアドインを 2.7 で再コンパイルする場合（コード変更が行われた場合など）、ターゲット フレームワークの最小値を 4.8 に設定していないと、コンパイルできません。
 
 <!--Please consult technical support article [How To: Convert a version 2.0 to 2.4 ArcGIS Pro SDK add-in solution to Pro 2.5 and later versions](https://support.esri.com/en/Technical-Article/000022645) for more information-->
 詳細は次の [How To: Convert a version 2.0 to 2.4 ArcGIS Pro SDK add-in solution to Pro 2.5 and later versions](https://support.esri.com/en/Technical-Article/000022645) をご参照ください。
@@ -361,10 +378,10 @@ ArcGIS Pro API の変更点の詳細については [What's new for developers a
 #### 3. SDK リソース<!--2. SDK Resources-->
 
 <!--There are many ProConcepts, ProGuide, ProSnippets, and samples to help you get up and running with the new SDK features including:-->
-新しいSDKの機能を利用する手助けになるたくさんの ProConcepts, ProGuide, ProSnippets, と samples があります:
+新しいSDK の機能を利用する助けになる多くの ProConcepts, ProGuide, ProSnippets, と samples があります:
 
 <!--Updates to the SDK Resources include, but are not limited to:-->
-SDK リソースのアップデートには、以下のものが含まれますが、これらに限定されるものではありません:
+SDK リソース のアップデート には、以下のものが含まれますが、これらに限定されるものではありません:
 
 * [ProConcepts: Framework](https://github.com/Esri/arcgis-pro-sdk/wiki/ProConcepts-Framework)
 * [ProConcepts: Distributing Add-Ins Online](https://github.com/Esri/arcgis-pro-sdk/wiki/ProConcepts-Distributing-Add-Ins-Online)

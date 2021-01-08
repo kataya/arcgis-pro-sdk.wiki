@@ -10,7 +10,8 @@ Visual Studio:         2017, 2019
 .NET Target Framework: 4.8  
 ```
 
-The following ProSnippets are available:  
+<!--The following ProSnippets are available:  -->
+以下のProSnippets が利用可能です。  
 
 **ProSnippets by topic**  
 * [ProSnippets for Framework](#framework-snippets)
