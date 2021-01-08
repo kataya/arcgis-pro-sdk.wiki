@@ -91,7 +91,7 @@ _**CefSharp**_
 ArcGIS Pro SDK for .NET は、以下のいずれかのオプションを使用してダウンロードし、インストールすることができます:
 
 <!--Read the [ProGuide: Installation and Upgrade](http://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Installation-and-Upgrade) for detailed installation instructions.-->
-詳細なインストール方法は、[ProGuide: Installation and Upgrade](http://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Installation-and-Upgrade) をご参照ください。
+詳細なインストール方法は、[ProGuide: Installation and Upgrade (_ja)](https://github.com/kataya/arcgis-pro-sdk/wiki/ProGuide-Installation-and-Upgrade) をご参照ください。
 
 
 ## ArcGIS Pro SDK for .NET components
@@ -208,7 +208,7 @@ Pro Generate DAML Ids utility | ArcGIS Pro Desktop Application Markup Language (
 ## Getting started
 
 <!--See [ProGuide: Build your first add-in](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Build-Your-First-Add-in) for step-by-step instructions on creating a basic button that appears on the ArcGIS Pro ribbon.-->
-ArcGIS Pro のリボンに表示されるボタンの作成方法は、[ProGuide: Build your first add-in](https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-Build-Your-First-Add-in) をご参照ください。
+ArcGIS Pro のリボンに表示されるボタンの作成方法は、[ProGuide: Build your first add-in (_ja)](https://github.com/kataya/arcgis-pro-sdk/wiki/ProGuide-Build-Your-First-Add-in) をご参照ください。
 
 ## ProSnippets
 
